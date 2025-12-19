@@ -4,7 +4,7 @@
 
 ## Overview
 
-PulseLink is a personal safety app that listens for discreet trigger phrases and instantly escalates alerts to trusted contacts with location context. The app provides peace of mind through continuous background monitoring while maintaining user privacy and data security.
+PulseLink Suite is a personal safety app that listens for discreet trigger phrases and instantly escalates alerts to trusted contacts with location context. The app provides peace of mind through continuous background monitoring while maintaining user privacy and data security. The Suite consists of Beacon, a safe messaging app, Pulselink Pro, and Pulselink Premium.
 
 **Current Status:** Alpha Release - Fresh rebuild completed November 2, 2025
 
@@ -375,7 +375,8 @@ This project is open source. See the repository for license details.
 For support, please:
 1. Check the [Issues](https://github.com/DamienLove/pulselink/issues) page
 2. Review existing discussions
-3. Open a new issue with details
+3. Review the FAQ located on the homescreen near settings
+4. Open a new issue with details
 
 **Emergency Disclaimer:** PulseLink is a supplementary safety tool. In true emergencies, always contact official emergency services immediately (911, 999, etc.).
 
