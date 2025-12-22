@@ -25,6 +25,10 @@ PulseLink Suite is a personal safety messaging app that listens for discreet tri
 - **Critical notifications** that override Do Not Disturb settings
 - **Location sharing** - both last-known and live location updates
 - **Optional phone call prompts** for immediate voice contact
+- **Quick, single button or voice assist request** to trusted contacts
+- **Urgent/lower volume notification** tones for non-emergency messages 
+- **Multi-Connection** for emergencies and urgent messages 
+- **Email fallback** for when SMS is not active
 
 ### 👥 Contact Management
 - Separate escalation profiles per tier:
@@ -38,6 +42,20 @@ PulseLink Suite is a personal safety messaging app that listens for discreet tri
 - Discreet alert activation without drawing attention
 - Critical for situations requiring stealth
 
+** Beacon
+- Included with Pulselink and Pulselink Pro
+- Default SMS app loaded with featured
+- customizable
+- caller ID/spam block
+- Auto deletes OTP's
+
+** Premium
+- monthly subscription added to pro or free
+- 
+
+** Security
+- Acknowledgement Handshake with trusted contact devices
+- 
 ---
 
 ## User Interface
