@@ -53,9 +53,7 @@ PulseLink Suite is a personal safety messaging app that listens for discreet tri
 - monthly subscription added to pro or free
 - 
 
-** Security
-- Acknowledgement Handshake with trusted contact devices
-- 
+
 ---
 
 ## User Interface
