@@ -41,17 +41,19 @@ PulseLink Suite is a personal safety messaging app that listens for discreet tri
 - Suppresses local UI feedback while signaling contacts
 - Discreet alert activation without drawing attention
 - Critical for situations requiring stealth
+- Crash detection
 
-## Beacon
+### Beacon
 - Included with Pulselink and Pulselink Pro
 - Default SMS app loaded with featured
 - customizable
 - caller ID/spam block
 - Auto deletes OTP's
 
-## Premium
+### Premium
 - monthly subscription added to pro or free
-- 
+- AI integration and can send alerts
+- Caller ID
 
 
 ---
