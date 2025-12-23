@@ -4,7 +4,7 @@
 
 ## Overview
 
-PulseLink Suite is a personal safety messaging app that listens for discreet trigger phrases and instantly escalates alerts to trusted contacts with location context. The app provides peace of mind through continuous background monitoring while maintaining user privacy and data security. The Suite consists of Pulselink and Pulselink Pro.
+PulseLink Suite is a personal safety messaging app that listens for discreet trigger phrases and instantly escalates alerts to trusted contacts with location context. The app provides peace of mind through continuous background monitoring while maintaining user privacy and data security. The Suite consists of Pulselink and Pulselink Pro with Beacon as an extension to both applications and Premium as a monthly subscription add on.
 
 **Current Status:** Alpha Release - Fresh rebuild completed November 2, 2025
 
